@@ -27,21 +27,13 @@ Specify your settings in the file: /Config/publish.cfg:
    - markdown_github (use only markdown github if you need extensions not supported in gfm)
 
 - Specify the folder you would like to export to
+- Specify if you want to export pages or sections
 - Specify if you want to overwrite the OneNote Published file or not if existing
 - Specify if you want to overwrite attachments published or not if existing
 
-Then simply run the script "ExportOneNoteHierarchy.ps1"
-
-## Notes
-
-- the script will not export encrypted objects. TODO is to report this in a warning file
-- more Pandoc conversion options TODO
-- more MD specific after conversions TODO (did not implement all stuff in the other forks yet)
-- Publish on section or notebook level TODO
-- Log file instead of Global Error TODO
-- Im doubting docx is a good base for md since its does not export the checkboxes while html does
-- More metadata would be available for export in md
+Then simply run the batch file Start Export.bat 
+or run the script "ExportOneNoteHierarchy.ps1"
 
 ## Forked
 
-Forked from: https://github.com/SjoerdV/ConvertOneNote2MarkDown and some input from https://github.com/nixsee/ConvertOneNote2MarkDown
+Forked from: https://github.com/projectje/OneNoteExporterAkaPublisher forked from: https://github.com/SjoerdV/ConvertOneNote2MarkDown and some input from https://github.com/nixsee/ConvertOneNote2MarkDown
